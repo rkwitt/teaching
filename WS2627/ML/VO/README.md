@@ -66,5 +66,6 @@ Zur Vorbereitung auf die jeweils nächste Vorlesungseinheit bitte ich Sie, die n
 ### Mitschrift / Slides
 
 - [Introduction (Slides)](material/Introduction.pdf)
-- [Mitschrift (Stand: 02.11.2026)](material/Mitschrift.pdf)
+- [Mitschrift (Stand: 30.11.2026)](material/Mitschrift.pdf)
+- [Folien](material/machinelearning_ws2026_eval_compressed.pdf)
 - [LDA Notebook](material/LDA.ipynb)
