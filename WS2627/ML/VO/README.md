@@ -7,7 +7,7 @@
 
 | | Datum, Zeit, Ort |
 |--------|----------------|
-| 1. Termin | 27. Jänner 2027 |
+| 1. Termin | 27. Jänner 2027 (16:30, T02) |
 | 3. Termin | wird noch bekannt gegeben |
 | 3. Termin | wird noch bekannt gegeben |
 
