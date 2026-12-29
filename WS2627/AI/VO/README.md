@@ -13,7 +13,7 @@
 
 | | Datum, Zeit, Ort |
 |--------|----------------|
-| 1. Termin | 13.01.2027 (13:00, HS Lise-Meitner |
+| 1. Termin | 13.01.2027 (13:00, HS Lise Meitner) |
 | 2. Termin | wird noch fixiert |
 | 3. Termin | wird noch fixiert |
 
@@ -21,7 +21,7 @@
 
 | | Datum, Zeit, Ort |
 |--------|----------------|
-| 1. Termin | 27.01.2026 (letzte VO Einheit) |
+| 1. Termin | 27.01.2026 (letzte VO Einheit, HS Lise Meitner) |
 | 2. Termin | wird noch fixiert |
 | 3. Termin | wird noch fixiert |
 
