@@ -11,8 +11,8 @@
 ## News / Important dates
 
 - **Begin of lecture**: Oct. 7, 2026 (Vorbesprechung/Administrative stuff)
-- **Location**: Seminarraum 1 (CPM Building, 1st floor)
-- **Time**: 8:30am (first lecture starts at 9:00am on Oct. 7, 2026)
+- **Location**: HS Lise Meitner (CPM Building)
+- **Time**: 8:45am (first lecture starts at 9:00am on Oct. 7, 2026)
 
 ## General
 
