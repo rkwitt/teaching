@@ -4,7 +4,7 @@
 
 |  | Date, Time, Place |
 |--------|----------------|
-| 1st exam date  | tba |
+| 1st exam date  | 01/27/27, 8:45am (HS Lise Meitner) |
 | 2nd exam date  | tba |
 | 3d exam date   | tba |
 
